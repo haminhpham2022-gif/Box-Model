@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eco Magazine — Box Model & Float Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Page Header -->
+  <header class="site-header">
+    <h1>Eco Magazine</h1>
+    <p class="tagline">Exploring forests, oceans, and everyday actions that protect our planet.</p>
+  </header>
+
+  <!--  this nav is floated to show how text wraps alongside floats -->
+  <nav class="sidebar float-right">
+    <h2 class="sidebar-title">Quick Actions</h2>
+    <ul>
+      <li><a href="#forest">Plant a tree</a></li>
+      <li><a href="#ocean">Clean a beach</a></li>
+      <li><a href="#recycle">Sort your waste</a></li>
+    </ul>
+
+    <!-- A visual box model demo block inside the sidebar -->
+    <div class="box-model-demo">
+      <h3>Box Model Demo</h3>
+      <p>Content</p>
+      <!-- The colored layers around this box illustrate padding, border, and margin -->
+    </div>
+  </nav>
+
+  <!-- Main content wrapper with clearfix to contain floats -->
+  <main class="content-wrapper clearfix">
+
+    <!-- This hero section is not floated to show normal flow -->
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=800&auto=format&fit=crop" alt="Sunlit forest canopy" class="hero-img" />
+      <div class="hero-text">
+        <h2>Protecting Biodiversity</h2>
+        <p>
+          Forests, wetlands, and coral reefs are home to millions of species. 
+          Small actions—like reducing plastic and planting native trees—can ripple into big impacts.
+        </p>
+      </div>
+    </section>
+
+    <!-- Two floated cards to create a magazine-style layout -->
+    <section id="forest" class="eco-card float-left">
+      <h3>Forest Health</h3>
+      <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?q=80&w=600&auto=format&fit=crop" alt="Misty forest" />
+      <p>
+        Healthy forests absorb carbon, prevent erosion, and support communities. 
+        Plant native species and avoid deforestation-linked products.
+      </p>
+      <a href="#" class="button">Learn tree-planting basics</a>
+    </section>
+
+    <section id="ocean" class="eco-card float-left">
+      <h3>Ocean Care</h3>
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop" alt="Ocean wave" />
+      <p>
+        Oceans regulate climate and feed billions. Reduce plastic, support reef-safe products, and join local clean-ups.
+      </p>
+      <a href="#" class="button">Join a beach clean-up</a>
+    </section>
+
+    <!-- Clear float line: ensures next block starts below floated cards -->
+    <div class="clear-line"></div>
+
+    <!--  A right-floated image to show text wrapping to the left -->
+    <section id="recycle" class="article">
+      <img src="https://images.unsplash.com/photo-1527474305487-b87b6c738003?q=80&w=500&auto=format&fit=crop" alt="Recycling bins" class="float-right img-small" />
+      <h3>Smart Recycling</h3>
+      <p>
+        Sort waste by local guidelines. Clean containers, separate organics for compost, and 
+        reduce single-use items to cut landfill and emissions.
+      </p>
+      <p>
+        When a float is applied to the image, this text wraps around it. Notice the margins 
+        that create breathing room so text doesn’t bump into the image.
+      </p>
+    </section>
+
+    <!--: A visual section showing borders, padding, and margins in action -->
+    <section class="box-gallery">
+      <h3>Box Model Gallery</h3>
+      <div class="box box-a">
+        <strong>Box A:</strong> Thick border, generous padding, wide margin.
+      </div>
+      <div class="box box-b">
+        <strong>Box B:</strong> Thin border, small padding, small margin.
+      </div>
+      <div class="box box-c">
+        <strong>Box C:</strong> No border, medium padding, medium margin.
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>Made for learning the CSS box model and floats—with love for the environment.</p>
+  </footer>
+
+</body>
+</html>
